@@ -1,0 +1,7 @@
+﻿Screen1.Initialize:
+File.ReadFrom "/storage/emulated/0/KongLedger/ledger.csv"
+
+File.GotText:
+set globalList to list from csv table text
+remove list item 1 from globalList
+call Refresh
